@@ -1,16 +1,43 @@
 ## Welcome, Your Majeste 👋
+<div align="center">
 
-<!--
-**obada79/obada79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Obada 👋
 
-Here are some ideas to get you started:
+### Informatics Student | Flutter Developer | AI Learner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Studying **Informatics**
+- 📱 Building mobile apps with **Flutter & Dart**
+- 🤖 Exploring **Artificial Intelligence**
+- 🔭 Currently working on my **graduation project**: a mobile application
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frameworks & Interests**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6E40C9?style=for-the-badge)
+
+## 📌 Graduation Project
+
+> 📱 **Mobile Application** — currently in development. Stay tuned!
+
+---
+
+<div align="center">
+
+*Always learning, always building.* ✨
+
+</div>
